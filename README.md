@@ -14,10 +14,10 @@ This game contains flashing lights when switching rooms and loud audio.
 **Why I Made It:**
 I wanted to create a straight forward, yet engaging mini game where users can have fun trying to escape based on their intuition.
 
-**Tools**
+**Tools:**
   p5.js
 
-  **Links**
+  **Links:**
   https://editor.p5js.org/mayawalcott/full/vSLtBDTRx
   https://github.com/mayawalcott/adventure-game/blob/main/index.html
   
