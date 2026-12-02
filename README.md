@@ -1,7 +1,8 @@
 # adventure-game
 Project 1: Adventure Game: Escape the Haunted House - Maya Walcott
+
 **FLASH WARNING!** 
-This games contains flashing lights when switching rooms and loud audio. 
+This game contains flashing lights when switching rooms and loud audio. 
 
 **Description:** This is an interactive adventure game where the participant makes various choices to escape a haunted house. For each negative outcome a scream audio plays. 
 
